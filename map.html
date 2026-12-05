@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_93e731f6d957a29e23aace126dfcaf8d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_93e731f6d957a29e23aace126dfcaf8d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_93e731f6d957a29e23aace126dfcaf8d = L.map(
+                "map_93e731f6d957a29e23aace126dfcaf8d",
+                {
+                    center: [38.5434, -121.7413],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_fa341bfcdeb66a2525506be120cfd773 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_fa341bfcdeb66a2525506be120cfd773.addTo(map_93e731f6d957a29e23aace126dfcaf8d);
+        
+    
+            var marker_4f7ec3fae700edf5b77f6fc1e00a6314 = L.marker(
+                [38.5434, -121.7413],
+                {
+}
+            ).addTo(map_93e731f6d957a29e23aace126dfcaf8d);
+        
+    
+        var popup_8304dec7fff98c907f61ddb55f0af8b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7fd3767ac5d79d8348f994d934e2ac9b = $(`<div id="html_7fd3767ac5d79d8348f994d934e2ac9b" style="width: 100.0%; height: 100.0%;">Philz Coffee</div>`)[0];
+                popup_8304dec7fff98c907f61ddb55f0af8b3.setContent(html_7fd3767ac5d79d8348f994d934e2ac9b);
+            
+        
+
+        marker_4f7ec3fae700edf5b77f6fc1e00a6314.bindPopup(popup_8304dec7fff98c907f61ddb55f0af8b3)
+        ;
+
+        
+    
+    
+            marker_4f7ec3fae700edf5b77f6fc1e00a6314.bindTooltip(
+                `<div>
+                     Philz Coffee
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_851263abe77595df3cb1cbf827a7fc3a = L.marker(
+                [38.54638, -121.7394],
+                {
+}
+            ).addTo(map_93e731f6d957a29e23aace126dfcaf8d);
+        
+    
+        var popup_cd5366a4f852c27b05027cc1c1bd8ca3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1aef654c738706dc095ef9df3f5a2ea5 = $(`<div id="html_1aef654c738706dc095ef9df3f5a2ea5" style="width: 100.0%; height: 100.0%;">Good Friends Hawaiian Poke</div>`)[0];
+                popup_cd5366a4f852c27b05027cc1c1bd8ca3.setContent(html_1aef654c738706dc095ef9df3f5a2ea5);
+            
+        
+
+        marker_851263abe77595df3cb1cbf827a7fc3a.bindPopup(popup_cd5366a4f852c27b05027cc1c1bd8ca3)
+        ;
+
+        
+    
+    
+            marker_851263abe77595df3cb1cbf827a7fc3a.bindTooltip(
+                `<div>
+                     Good Friends Hawaiian Poke
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f25ee2c45f446bde1fb40d5e12d0d226 = L.marker(
+                [38.543, -121.7418],
+                {
+}
+            ).addTo(map_93e731f6d957a29e23aace126dfcaf8d);
+        
+    
+        var popup_9da7f9ce322a24ccf983a77cd1945222 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d93a8992c2a087d146c39880c47cf184 = $(`<div id="html_d93a8992c2a087d146c39880c47cf184" style="width: 100.0%; height: 100.0%;">Village Bakery</div>`)[0];
+                popup_9da7f9ce322a24ccf983a77cd1945222.setContent(html_d93a8992c2a087d146c39880c47cf184);
+            
+        
+
+        marker_f25ee2c45f446bde1fb40d5e12d0d226.bindPopup(popup_9da7f9ce322a24ccf983a77cd1945222)
+        ;
+
+        
+    
+    
+            marker_f25ee2c45f446bde1fb40d5e12d0d226.bindTooltip(
+                `<div>
+                     Village Bakery
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
